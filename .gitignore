@@ -1,0 +1,21 @@
+# ビルドの生成物
+/build
+
+# SkyWay Linux SDK (README.mdの手順で配置する)
+/include
+/libs
+skyway-linux-sdk-*.zip
+
+# BGM・録音した声などの音源 (ライセンス上、再配布できないものが多いため含めない)
+*.mp3
+*.wav
+*.flac
+*.ogg
+*.m4a
+*.pcm
+
+# tools/make_demo_video.sh の出力
+/demo.*
+
+# 記事の下書き
+/article
