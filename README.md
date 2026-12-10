@@ -35,7 +35,7 @@ skyway-bgm-bot
 ## セットアップ
 
 Ubuntu 24.04（amd64）で動作を確認しています。
-PCMの入出力を使うため、SkyWay Linux SDKはv4.3.0以降が必要です。
+PCMの入出力を使うため、SkyWay Linux SDKはv3.2.0以降が必要です。
 
 ### 1. 必要なパッケージをインストールする
 
